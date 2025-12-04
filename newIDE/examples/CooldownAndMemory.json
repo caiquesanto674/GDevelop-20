@@ -1,0 +1,146 @@
+{
+  "gdVersion": {
+    "build": 99,
+    "major": 5,
+    "minor": 0,
+    "revision": 0
+  },
+  "properties": {
+    "adaptGameResolutionAtRuntime": true,
+    "folderProject": false,
+    "orientation": "landscape",
+    "packageName": "com.example.gdevelop.cooldownandmemory",
+    "projectFile": "C:\\Users\\Jules\\Documents\\GDevelop projects\\CooldownAndMemory\\game.json",
+    "scaleMode": "linear",
+    "sizeOnStartupMode": "adaptWidth",
+    "useExternalSourceFiles": false,
+    "version": "1.0.0",
+    "name": "Cooldown and Memory Example",
+    "author": "Jules",
+    "windowWidth": 800,
+    "windowHeight": 600,
+    "latestCompilationDirectory": "",
+    "maxFPS": 60,
+    "minFPS": 20,
+    "verticalSync": false,
+    "platformSpecificAssets": {},
+    "loadingScreen": {
+      "showGDevelopSplash": true
+    },
+    "extensions": [
+      {
+        "name": "BuiltinObject"
+      },
+      {
+        "name": "BuiltinSprite"
+      },
+      {
+        "name": "CooldownBehavior"
+      },
+      {
+        "name": "MemoryBehavior"
+      }
+    ],
+    "platforms": [
+      {
+        "name": "GDevelop C++ platform"
+      },
+      {
+        "name": "GDevelop JS platform"
+      }
+    ],
+    "currentPlatform": "GDevelop JS platform"
+  },
+  "resources": {
+    "resources": []
+  },
+  "objects": [],
+  "scenes": [
+    {
+      "name": "New scene",
+      "backgroundColor": {
+        "b": 209,
+        "g": 209,
+        "r": 209
+      },
+      "title": "",
+      "sceneType": "Standard",
+      "stopSoundsOnStartup": true,
+      "behaviorsSharedData": [],
+      "objects": [
+        {
+          "name": "Player",
+          "type": "Sprite",
+          "updateIfNotVisible": false,
+          "variables": [],
+          "behaviors": [
+            {
+              "name": "Cooldown",
+              "type": "CooldownBehavior::CooldownBehavior",
+              "duration": 5,
+              "turnBased": false
+            },
+            {
+              "name": "Memory",
+              "type": "MemoryBehavior::MemoryBehavior"
+            }
+          ],
+          "animations": [
+            {
+              "name": "",
+              "useMultipleDirections": false,
+              "directions": [
+                {
+                  "looping": false,
+                  "timeBetweenFrames": 1,
+                  "sprites": [
+                    {
+                      "hasCustomCollisionMask": false,
+                      "image": "p1_stand.png",
+                      "points": [],
+                      "originPoint": {
+                        "name": "origine",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "centerPoint": {
+                        "automatic": true,
+                        "name": "centre",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "customCollisionMask": []
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "layers": [
+        {
+          "name": "",
+          "visibility": true,
+          "cameras": [
+            {
+              "defaultSize": true,
+              "defaultViewport": true,
+              "height": 0,
+              "viewportBottom": 1,
+              "viewportLeft": 0,
+              "viewportRight": 1,
+              "viewportTop": 0,
+              "width": 0
+            }
+          ],
+          "effects": []
+        }
+      ],
+      "events": []
+    }
+  ],
+  "eventsFunctionsExtensions": [],
+  "layouts": [],
+  "externalEvents": []
+}
